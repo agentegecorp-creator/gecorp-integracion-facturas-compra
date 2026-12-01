@@ -82,5 +82,17 @@
     "rejectedSii": 17,
     "accountingErrors": 6,
     "revisionOcReferential": 48
+  },
+  "2026-12": {
+    "sourceRun": "runs/sii_to_pipeline/20261201-060059",
+    "generatedAt": "2026-12-01T06:01:22.773711",
+    "mode": "dry-run / pendiente de publicación manual a Producción",
+    "createdAutomatically": 0,
+    "duplicates": 0,
+    "pendingApproval": 0,
+    "newVendors": 0,
+    "rejectedSii": 0,
+    "accountingErrors": 0,
+    "revisionOcReferential": 0
   }
 }
