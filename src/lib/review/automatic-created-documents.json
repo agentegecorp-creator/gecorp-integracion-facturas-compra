@@ -21189,5 +21189,162 @@
       }
     }
   ],
-  "2026-12": []
+  "2026-12": [
+    {
+      "id": "auto-2026-12-33-1064-15480941-4",
+      "sourceRun": "runs/sii_to_pipeline/20261201-170041",
+      "generatedAt": "2026-12-01T17:01:04.438345",
+      "vendor_name": "GIOVANNI OSVALDO DIAZ SILVA",
+      "vendor_rut": "15480941-4",
+      "folio": "1064",
+      "document_type": "33",
+      "issue_date": "2026-12-01",
+      "reception_date": "2026-12-01",
+      "bucket": "approved_auto",
+      "status": "resolved",
+      "amount_total": "1082900",
+      "summary_text": "Aprobada automáticamente por pipeline SII → NetSuite; pendiente de publicación manual a Producción.",
+      "sandbox_publish_status": "ready",
+      "production_publish_status": "ready",
+      "payload_json": {
+        "document": {
+          "documentType": "33",
+          "documentTypeLabel": "Documento SII 33",
+          "issueDate": "2026-12-01",
+          "operationalDate": "2026-12-01",
+          "amountExempt": "0",
+          "amountNet": "910000",
+          "amountVat": "172900",
+          "amountVatNonRecoverable": "0",
+          "amountOtherTax": "0",
+          "amountTotal": "1082900",
+          "purchaseOrderReference": null,
+          "accountId": "1048",
+          "locationId": "5",
+          "classId": "1",
+          "departmentId": "2",
+          "memo": "RCV F-1064 GIOVANNI OSVALDO DIAZ SILVA"
+        },
+        "context": {
+          "categoriaOc": "SIN_OC",
+          "simulatedNsId": "STUB-VENDORBILL-001",
+          "vendorIdProposed": "3154",
+          "accountIdProposed": "1048",
+          "locationIdProposed": "5",
+          "classIdProposed": "1",
+          "departmentIdProposed": "2",
+          "requesterIdProposed": null,
+          "documentTypeNsProposed": "2",
+          "accountingDateProposed": "2026-12-01",
+          "dueDate": "2026-12-31",
+          "sourceRun": "runs/sii_to_pipeline/20261201-170041",
+          "automaticCreationMode": "Pipeline automático; pendiente de Producción"
+        }
+      }
+    },
+    {
+      "id": "auto-2026-12-33-172621-96357000-7",
+      "sourceRun": "runs/sii_to_pipeline/20261201-170041",
+      "generatedAt": "2026-12-01T17:01:04.438345",
+      "vendor_name": "COMUNICACIONES BERMANN SPA",
+      "vendor_rut": "96357000-7",
+      "folio": "172621",
+      "document_type": "33",
+      "issue_date": "2026-12-01",
+      "reception_date": "2026-12-01",
+      "bucket": "approved_auto",
+      "status": "resolved",
+      "amount_total": "32059",
+      "summary_text": "Aprobada automáticamente por pipeline SII → NetSuite; pendiente de publicación manual a Producción.",
+      "sandbox_publish_status": "ready",
+      "production_publish_status": "ready",
+      "payload_json": {
+        "document": {
+          "documentType": "33",
+          "documentTypeLabel": "Documento SII 33",
+          "issueDate": "2026-12-01",
+          "operationalDate": "2026-12-01",
+          "amountExempt": "0",
+          "amountNet": "26940",
+          "amountVat": "5119",
+          "amountVatNonRecoverable": "0",
+          "amountOtherTax": "0",
+          "amountTotal": "32059",
+          "purchaseOrderReference": null,
+          "accountId": "686",
+          "locationId": "5",
+          "classId": "1",
+          "departmentId": "2",
+          "memo": "RCV F-172621 COMUNICACIONES BERMANN SPA"
+        },
+        "context": {
+          "categoriaOc": "SIN_OC",
+          "simulatedNsId": "STUB-VENDORBILL-001",
+          "vendorIdProposed": "3288",
+          "accountIdProposed": "686",
+          "locationIdProposed": "5",
+          "classIdProposed": "1",
+          "departmentIdProposed": "2",
+          "requesterIdProposed": null,
+          "documentTypeNsProposed": "2",
+          "accountingDateProposed": "2026-12-01",
+          "dueDate": "2026-12-16",
+          "sourceRun": "runs/sii_to_pipeline/20261201-170041",
+          "automaticCreationMode": "Pipeline automático; pendiente de Producción"
+        }
+      }
+    },
+    {
+      "id": "auto-2026-12-33-737-77958237-K",
+      "sourceRun": "runs/sii_to_pipeline/20261201-170041",
+      "generatedAt": "2026-12-01T17:01:04.438345",
+      "vendor_name": "TRANSPORTES JYT SPA",
+      "vendor_rut": "77958237-K",
+      "folio": "737",
+      "document_type": "33",
+      "issue_date": "2026-12-01",
+      "reception_date": "2026-12-01",
+      "bucket": "approved_auto",
+      "status": "resolved",
+      "amount_total": "595000",
+      "summary_text": "Aprobada automáticamente por pipeline SII → NetSuite; pendiente de publicación manual a Producción.",
+      "sandbox_publish_status": "ready",
+      "production_publish_status": "ready",
+      "payload_json": {
+        "document": {
+          "documentType": "33",
+          "documentTypeLabel": "Documento SII 33",
+          "issueDate": "2026-12-01",
+          "operationalDate": "2026-12-01",
+          "amountExempt": "0",
+          "amountNet": "500000",
+          "amountVat": "95000",
+          "amountVatNonRecoverable": "0",
+          "amountOtherTax": "0",
+          "amountTotal": "595000",
+          "purchaseOrderReference": null,
+          "accountId": "1048",
+          "locationId": "5",
+          "classId": "1",
+          "departmentId": "2",
+          "memo": "RCV F-737 TRANSPORTES JYT SPA"
+        },
+        "context": {
+          "categoriaOc": "OC_RECOMENDADA",
+          "simulatedNsId": "STUB-VENDORBILL-001",
+          "vendorIdProposed": "5937",
+          "accountIdProposed": "1048",
+          "locationIdProposed": "5",
+          "classIdProposed": "1",
+          "departmentIdProposed": "2",
+          "requesterIdProposed": null,
+          "documentTypeNsProposed": "2",
+          "accountingDateProposed": "2026-12-01",
+          "dueDate": "2026-12-01",
+          "sourceRun": "runs/sii_to_pipeline/20261201-170041",
+          "automaticCreationMode": "Pipeline automático; pendiente de Producción"
+        }
+      }
+    }
+  ]
 }
