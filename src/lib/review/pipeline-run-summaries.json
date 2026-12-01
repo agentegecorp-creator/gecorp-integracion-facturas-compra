@@ -72,16 +72,16 @@
     "revisionOcReferential": 24
   },
   "2026-11": {
-    "sourceRun": "runs/sii_to_pipeline/20261130-170052",
-    "generatedAt": "2026-11-30T17:01:15.712858",
+    "sourceRun": "runs/sii_to_pipeline/20261201-060522",
+    "generatedAt": "2026-12-01T06:05:45.138426",
     "mode": "dry-run / pendiente de publicación manual a Producción",
     "createdAutomatically": 52,
     "duplicates": 0,
-    "pendingApproval": 21,
-    "newVendors": 11,
+    "pendingApproval": 22,
+    "newVendors": 12,
     "rejectedSii": 17,
     "accountingErrors": 6,
-    "revisionOcReferential": 48
+    "revisionOcReferential": 52
   },
   "2026-12": {
     "sourceRun": "runs/sii_to_pipeline/20261201-060059",
