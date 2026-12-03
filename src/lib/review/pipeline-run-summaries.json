@@ -84,15 +84,15 @@
     "revisionOcReferential": 52
   },
   "2026-12": {
-    "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-    "generatedAt": "2026-12-03T11:46:09.316170",
+    "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+    "generatedAt": "2026-12-03T17:06:34.216539",
     "mode": "dry-run / pendiente de publicación manual a Producción",
-    "createdAutomatically": 11,
+    "createdAutomatically": 12,
     "duplicates": 0,
     "pendingApproval": 3,
     "newVendors": 3,
     "rejectedSii": 4,
     "accountingErrors": 0,
-    "revisionOcReferential": 11
+    "revisionOcReferential": 12
   }
 }

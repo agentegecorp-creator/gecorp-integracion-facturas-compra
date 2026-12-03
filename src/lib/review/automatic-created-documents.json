@@ -21192,8 +21192,8 @@
   "2026-12": [
     {
       "id": "auto-2026-12-33-1064-15480941-4",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "GIOVANNI OSVALDO DIAZ SILVA",
       "vendor_rut": "15480941-4",
       "folio": "1064",
@@ -21237,15 +21237,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-01",
           "dueDate": "2026-12-31",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-172621-96357000-7",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "COMUNICACIONES BERMANN SPA",
       "vendor_rut": "96357000-7",
       "folio": "172621",
@@ -21289,15 +21289,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-01",
           "dueDate": "2026-12-16",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-737-77958237-K",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "TRANSPORTES JYT SPA",
       "vendor_rut": "77958237-K",
       "folio": "737",
@@ -21341,15 +21341,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-01",
           "dueDate": "2026-12-01",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-294581-76207726-4",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "TRANSPORTES SUSAN TALADRIZ EIRL",
       "vendor_rut": "76207726-4",
       "folio": "294581",
@@ -21393,15 +21393,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-01",
           "dueDate": "2026-12-31",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-74210484-76124890-1",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "Telefónica Móviles Chile S.A.",
       "vendor_rut": "76124890-1",
       "folio": "74210484",
@@ -21445,15 +21445,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-01",
           "dueDate": "2026-12-31",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-41291-76085857-9",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "GLOBE EXPRESS SERVICES CHILE SPA",
       "vendor_rut": "76085857-9",
       "folio": "41291",
@@ -21497,15 +21497,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-02",
           "dueDate": "2027-01-01",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-169179-83274700-9",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "Navarro y Cia Spa",
       "vendor_rut": "83274700-9",
       "folio": "169179",
@@ -21549,15 +21549,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-02",
           "dueDate": "2027-01-31",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-8475-76067893-7",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "EGA KAT DISTRIBUCION CHILE S.A.",
       "vendor_rut": "76067893-7",
       "folio": "8475",
@@ -21601,15 +21601,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-02",
           "dueDate": "2027-01-01",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-71448-76178665-2",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "Megacentro Chile SpA",
       "vendor_rut": "76178665-2",
       "folio": "71448",
@@ -21653,15 +21653,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-02",
           "dueDate": "2026-12-02",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-33-4287974-85896100-9",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "SERVICIOS EQUIFAX CHILE LIMITADA",
       "vendor_rut": "85896100-9",
       "folio": "4287974",
@@ -21705,15 +21705,15 @@
           "documentTypeNsProposed": "2",
           "accountingDateProposed": "2026-12-01",
           "dueDate": "2026-12-31",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
     },
     {
       "id": "auto-2026-12-34-44042-76085857-9",
-      "sourceRun": "runs/sii_to_pipeline/20261203-114546",
-      "generatedAt": "2026-12-03T11:46:09.316170",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
       "vendor_name": "GLOBE EXPRESS SERVICES CHILE SPA",
       "vendor_rut": "76085857-9",
       "folio": "44042",
@@ -21757,7 +21757,59 @@
           "documentTypeNsProposed": "104",
           "accountingDateProposed": "2026-12-02",
           "dueDate": "2027-01-01",
-          "sourceRun": "runs/sii_to_pipeline/20261203-114546",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+          "automaticCreationMode": "Pipeline automático; pendiente de Producción"
+        }
+      }
+    },
+    {
+      "id": "auto-2026-12-61-6257-76085857-9",
+      "sourceRun": "runs/sii_to_pipeline/20261203-170611",
+      "generatedAt": "2026-12-03T17:06:34.216539",
+      "vendor_name": "GLOBE EXPRESS SERVICES CHILE SPA",
+      "vendor_rut": "76085857-9",
+      "folio": "6257",
+      "document_type": "61",
+      "issue_date": "2026-12-03",
+      "reception_date": "2026-12-03",
+      "bucket": "approved_auto",
+      "status": "resolved",
+      "amount_total": "17850",
+      "summary_text": "Aprobada automáticamente por pipeline SII → NetSuite; pendiente de publicación manual a Producción.",
+      "sandbox_publish_status": "ready",
+      "production_publish_status": "ready",
+      "payload_json": {
+        "document": {
+          "documentType": "61",
+          "documentTypeLabel": "Nota de Crédito Electrónica (61)",
+          "issueDate": "2026-12-03",
+          "operationalDate": "2026-12-03",
+          "amountExempt": "0",
+          "amountNet": "15000",
+          "amountVat": "2850",
+          "amountVatNonRecoverable": "0",
+          "amountOtherTax": "0",
+          "amountTotal": "17850",
+          "purchaseOrderReference": null,
+          "accountId": "1048",
+          "locationId": "5",
+          "classId": "1",
+          "departmentId": "2",
+          "memo": "RCV F-6257 GLOBE EXPRESS SERVICES CHILE SPA"
+        },
+        "context": {
+          "categoriaOc": "OC_RECOMENDADA",
+          "simulatedNsId": "STUB-VENDORCREDIT-001",
+          "vendorIdProposed": "3177",
+          "accountIdProposed": "1048",
+          "locationIdProposed": "5",
+          "classIdProposed": "1",
+          "departmentIdProposed": "2",
+          "requesterIdProposed": "731",
+          "documentTypeNsProposed": "107",
+          "accountingDateProposed": "2026-12-03",
+          "dueDate": "2027-01-02",
+          "sourceRun": "runs/sii_to_pipeline/20261203-170611",
           "automaticCreationMode": "Pipeline automático; pendiente de Producción"
         }
       }
