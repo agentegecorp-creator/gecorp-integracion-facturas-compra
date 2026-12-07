@@ -2029,8 +2029,8 @@
   "2026-12": [
     {
       "id": "unclassified-2026-12-34-17534189-0",
-      "sourceRun": "runs/sii_to_pipeline/20261207-114623",
-      "generatedAt": "2026-12-07T11:46:45.834126",
+      "sourceRun": "runs/sii_to_pipeline/20261207-170048",
+      "generatedAt": "2026-12-07T17:01:11.069038",
       "vendor_name": "SCOTIABANK CHILE",
       "vendor_rut": "97018000-1",
       "folio": "17534189",
@@ -2056,7 +2056,7 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261207-114623"
+          "sourceRun": "runs/sii_to_pipeline/20261207-170048"
         }
       }
     }
