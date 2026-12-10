@@ -2029,8 +2029,8 @@
   "2026-12": [
     {
       "id": "unclassified-2026-12-34-17534189-0",
-      "sourceRun": "runs/sii_to_pipeline/20261210-114534",
-      "generatedAt": "2026-12-10T11:45:58.028725",
+      "sourceRun": "runs/sii_to_pipeline/20261210-170058",
+      "generatedAt": "2026-12-10T17:01:21.056676",
       "vendor_name": "SCOTIABANK CHILE",
       "vendor_rut": "97018000-1",
       "folio": "17534189",
@@ -2056,14 +2056,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261210-114534"
+          "sourceRun": "runs/sii_to_pipeline/20261210-170058"
         }
       }
     },
     {
       "id": "unclassified-2026-12-914-3660322463-1",
-      "sourceRun": "runs/sii_to_pipeline/20261210-114534",
-      "generatedAt": "2026-12-10T11:45:58.028725",
+      "sourceRun": "runs/sii_to_pipeline/20261210-170058",
+      "generatedAt": "2026-12-10T17:01:21.056676",
       "vendor_name": "Importación",
       "vendor_rut": "55555555-5",
       "folio": "3660322463",
@@ -2089,14 +2089,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261210-114534"
+          "sourceRun": "runs/sii_to_pipeline/20261210-170058"
         }
       }
     },
     {
       "id": "unclassified-2026-12-914-3660322456-2",
-      "sourceRun": "runs/sii_to_pipeline/20261210-114534",
-      "generatedAt": "2026-12-10T11:45:58.028725",
+      "sourceRun": "runs/sii_to_pipeline/20261210-170058",
+      "generatedAt": "2026-12-10T17:01:21.056676",
       "vendor_name": "Importación",
       "vendor_rut": "55555555-5",
       "folio": "3660322456",
@@ -2122,7 +2122,7 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261210-114534"
+          "sourceRun": "runs/sii_to_pipeline/20261210-170058"
         }
       }
     }
