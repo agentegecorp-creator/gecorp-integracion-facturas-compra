@@ -2029,8 +2029,8 @@
   "2026-12": [
     {
       "id": "unclassified-2026-12-34-17534189-0",
-      "sourceRun": "runs/sii_to_pipeline/20261216-170047",
-      "generatedAt": "2026-12-16T17:01:09.728311",
+      "sourceRun": "runs/sii_to_pipeline/20261217-060027",
+      "generatedAt": "2026-12-17T06:00:51.169331",
       "vendor_name": "SCOTIABANK CHILE",
       "vendor_rut": "97018000-1",
       "folio": "17534189",
@@ -2056,14 +2056,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261216-170047"
+          "sourceRun": "runs/sii_to_pipeline/20261217-060027"
         }
       }
     },
     {
       "id": "unclassified-2026-12-34-17535669-1",
-      "sourceRun": "runs/sii_to_pipeline/20261216-170047",
-      "generatedAt": "2026-12-16T17:01:09.728311",
+      "sourceRun": "runs/sii_to_pipeline/20261217-060027",
+      "generatedAt": "2026-12-17T06:00:51.169331",
       "vendor_name": "SCOTIABANK CHILE",
       "vendor_rut": "97018000-1",
       "folio": "17535669",
@@ -2089,14 +2089,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261216-170047"
+          "sourceRun": "runs/sii_to_pipeline/20261217-060027"
         }
       }
     },
     {
       "id": "unclassified-2026-12-914-3660322463-2",
-      "sourceRun": "runs/sii_to_pipeline/20261216-170047",
-      "generatedAt": "2026-12-16T17:01:09.728311",
+      "sourceRun": "runs/sii_to_pipeline/20261217-060027",
+      "generatedAt": "2026-12-17T06:00:51.169331",
       "vendor_name": "Importación",
       "vendor_rut": "55555555-5",
       "folio": "3660322463",
@@ -2122,14 +2122,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261216-170047"
+          "sourceRun": "runs/sii_to_pipeline/20261217-060027"
         }
       }
     },
     {
       "id": "unclassified-2026-12-914-3660322456-3",
-      "sourceRun": "runs/sii_to_pipeline/20261216-170047",
-      "generatedAt": "2026-12-16T17:01:09.728311",
+      "sourceRun": "runs/sii_to_pipeline/20261217-060027",
+      "generatedAt": "2026-12-17T06:00:51.169331",
       "vendor_name": "Importación",
       "vendor_rut": "55555555-5",
       "folio": "3660322456",
@@ -2155,14 +2155,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261216-170047"
+          "sourceRun": "runs/sii_to_pipeline/20261217-060027"
         }
       }
     },
     {
       "id": "unclassified-2026-12-914-3660322875-4",
-      "sourceRun": "runs/sii_to_pipeline/20261216-170047",
-      "generatedAt": "2026-12-16T17:01:09.728311",
+      "sourceRun": "runs/sii_to_pipeline/20261217-060027",
+      "generatedAt": "2026-12-17T06:00:51.169331",
       "vendor_name": "Importación",
       "vendor_rut": "55555555-5",
       "folio": "3660322875",
@@ -2188,7 +2188,7 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261216-170047"
+          "sourceRun": "runs/sii_to_pipeline/20261217-060027"
         }
       }
     }
