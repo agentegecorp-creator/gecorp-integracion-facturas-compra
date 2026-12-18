@@ -84,8 +84,8 @@
     "revisionOcReferential": 52
   },
   "2026-12": {
-    "sourceRun": "runs/sii_to_pipeline/20261217-170045",
-    "generatedAt": "2026-12-17T17:01:08.541348",
+    "sourceRun": "runs/sii_to_pipeline/20261218-060047",
+    "generatedAt": "2026-12-18T06:01:10.072897",
     "mode": "dry-run / pendiente de publicación manual a Producción",
     "createdAutomatically": 41,
     "duplicates": 0,

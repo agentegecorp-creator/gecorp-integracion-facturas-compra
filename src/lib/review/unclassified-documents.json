@@ -2029,8 +2029,8 @@
   "2026-12": [
     {
       "id": "unclassified-2026-12-34-17534189-0",
-      "sourceRun": "runs/sii_to_pipeline/20261217-170045",
-      "generatedAt": "2026-12-17T17:01:08.541348",
+      "sourceRun": "runs/sii_to_pipeline/20261218-060047",
+      "generatedAt": "2026-12-18T06:01:10.072897",
       "vendor_name": "SCOTIABANK CHILE",
       "vendor_rut": "97018000-1",
       "folio": "17534189",
@@ -2056,14 +2056,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261217-170045"
+          "sourceRun": "runs/sii_to_pipeline/20261218-060047"
         }
       }
     },
     {
       "id": "unclassified-2026-12-34-17535669-1",
-      "sourceRun": "runs/sii_to_pipeline/20261217-170045",
-      "generatedAt": "2026-12-17T17:01:08.541348",
+      "sourceRun": "runs/sii_to_pipeline/20261218-060047",
+      "generatedAt": "2026-12-18T06:01:10.072897",
       "vendor_name": "SCOTIABANK CHILE",
       "vendor_rut": "97018000-1",
       "folio": "17535669",
@@ -2089,14 +2089,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261217-170045"
+          "sourceRun": "runs/sii_to_pipeline/20261218-060047"
         }
       }
     },
     {
       "id": "unclassified-2026-12-914-3660322463-2",
-      "sourceRun": "runs/sii_to_pipeline/20261217-170045",
-      "generatedAt": "2026-12-17T17:01:08.541348",
+      "sourceRun": "runs/sii_to_pipeline/20261218-060047",
+      "generatedAt": "2026-12-18T06:01:10.072897",
       "vendor_name": "Importación",
       "vendor_rut": "55555555-5",
       "folio": "3660322463",
@@ -2122,14 +2122,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261217-170045"
+          "sourceRun": "runs/sii_to_pipeline/20261218-060047"
         }
       }
     },
     {
       "id": "unclassified-2026-12-914-3660322456-3",
-      "sourceRun": "runs/sii_to_pipeline/20261217-170045",
-      "generatedAt": "2026-12-17T17:01:08.541348",
+      "sourceRun": "runs/sii_to_pipeline/20261218-060047",
+      "generatedAt": "2026-12-18T06:01:10.072897",
       "vendor_name": "Importación",
       "vendor_rut": "55555555-5",
       "folio": "3660322456",
@@ -2155,14 +2155,14 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261217-170045"
+          "sourceRun": "runs/sii_to_pipeline/20261218-060047"
         }
       }
     },
     {
       "id": "unclassified-2026-12-914-3660322875-4",
-      "sourceRun": "runs/sii_to_pipeline/20261217-170045",
-      "generatedAt": "2026-12-17T17:01:08.541348",
+      "sourceRun": "runs/sii_to_pipeline/20261218-060047",
+      "generatedAt": "2026-12-18T06:01:10.072897",
       "vendor_name": "Importación",
       "vendor_rut": "55555555-5",
       "folio": "3660322875",
@@ -2188,7 +2188,40 @@
         },
         "context": {
           "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
-          "sourceRun": "runs/sii_to_pipeline/20261217-170045"
+          "sourceRun": "runs/sii_to_pipeline/20261218-060047"
+        }
+      }
+    },
+    {
+      "id": "unclassified-2026-12-914-3660322742-5",
+      "sourceRun": "runs/sii_to_pipeline/20261218-060047",
+      "generatedAt": "2026-12-18T06:01:10.072897",
+      "vendor_name": "Importación",
+      "vendor_rut": "55555555-5",
+      "folio": "3660322742",
+      "document_type": "914",
+      "issue_date": "2026-12-17",
+      "reception_date": "2026-12-17",
+      "bucket": "unclassified_rcv",
+      "status": "exception",
+      "amount_total": "22040071",
+      "summary_text": "Documento del RCV sin clasificación operativa en la corrida SII → NetSuite.",
+      "sandbox_publish_status": "not_ready",
+      "payload_json": {
+        "document": {
+          "documentType": "914",
+          "documentTypeLabel": "Documento SII 914",
+          "amountExempt": "0",
+          "amountNet": "18521067",
+          "amountVat": "3519003",
+          "amountVatNonRecoverable": "0",
+          "amountOtherTax": "0",
+          "amountTotal": "22040071",
+          "memo": "RCV F-3660322742 Importación"
+        },
+        "context": {
+          "motivo": "No aparece en creadas automáticas, revisión, errores, rechazos ni proveedores nuevos del reporte pipeline.",
+          "sourceRun": "runs/sii_to_pipeline/20261218-060047"
         }
       }
     }
