@@ -84,12 +84,12 @@
     "revisionOcReferential": 52
   },
   "2026-12": {
-    "sourceRun": "runs/sii_to_pipeline/20261228-060031",
-    "generatedAt": "2026-12-28T06:00:54.575216",
+    "sourceRun": "runs/sii_to_pipeline/20261228-114533",
+    "generatedAt": "2026-12-28T11:45:56.640461",
     "mode": "dry-run / pendiente de publicación manual a Producción",
     "createdAutomatically": 51,
     "duplicates": 0,
-    "pendingApproval": 20,
+    "pendingApproval": 21,
     "newVendors": 10,
     "rejectedSii": 16,
     "accountingErrors": 5,
