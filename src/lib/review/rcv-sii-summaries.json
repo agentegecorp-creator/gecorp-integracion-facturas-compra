@@ -1,7 +1,7 @@
 {
   "2026-02": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202602.csv",
-    "generatedAt": "2026-12-25T20:01:05.892Z",
+    "generatedAt": "2026-12-28T09:00:54.996Z",
     "rows": [
       {
         "documentType": "33",
@@ -51,7 +51,7 @@
   },
   "2026-03": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202603.csv",
-    "generatedAt": "2026-12-25T20:01:05.896Z",
+    "generatedAt": "2026-12-28T09:00:55.000Z",
     "rows": [
       {
         "documentType": "33",
@@ -101,7 +101,7 @@
   },
   "2026-04": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202604.csv",
-    "generatedAt": "2026-12-25T20:01:05.896Z",
+    "generatedAt": "2026-12-28T09:00:55.001Z",
     "rows": [
       {
         "documentType": "33",
@@ -140,7 +140,7 @@
   },
   "2026-05": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202605.csv",
-    "generatedAt": "2026-12-25T20:01:05.897Z",
+    "generatedAt": "2026-12-28T09:00:55.001Z",
     "rows": [
       {
         "documentType": "33",
@@ -179,7 +179,7 @@
   },
   "2026-06": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202606.csv",
-    "generatedAt": "2026-12-25T20:01:05.897Z",
+    "generatedAt": "2026-12-28T09:00:55.002Z",
     "rows": [
       {
         "documentType": "33",
@@ -240,7 +240,7 @@
   },
   "2026-07": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202607.csv",
-    "generatedAt": "2026-12-25T20:01:05.897Z",
+    "generatedAt": "2026-12-28T09:00:55.002Z",
     "rows": [
       {
         "documentType": "33",
@@ -290,7 +290,7 @@
   },
   "2026-08": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202608.csv",
-    "generatedAt": "2026-12-25T20:01:05.898Z",
+    "generatedAt": "2026-12-28T09:00:55.002Z",
     "rows": [
       {
         "documentType": "33",
@@ -340,7 +340,7 @@
   },
   "2026-09": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202609.csv",
-    "generatedAt": "2026-12-25T20:01:05.898Z",
+    "generatedAt": "2026-12-28T09:00:55.003Z",
     "rows": [
       {
         "documentType": "33",
@@ -401,7 +401,7 @@
   },
   "2026-10": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202610.csv",
-    "generatedAt": "2026-12-25T20:01:05.898Z",
+    "generatedAt": "2026-12-28T09:00:55.003Z",
     "rows": [
       {
         "documentType": "33",
@@ -451,7 +451,7 @@
   },
   "2026-11": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202611.csv",
-    "generatedAt": "2026-12-25T20:01:05.899Z",
+    "generatedAt": "2026-12-28T09:00:55.003Z",
     "rows": [
       {
         "documentType": "33",
@@ -501,29 +501,29 @@
   },
   "2026-12": {
     "sourceFile": "RCV_COMPRA_REGISTRO_76047831-8_202612.csv",
-    "generatedAt": "2026-12-25T20:01:05.899Z",
+    "generatedAt": "2026-12-28T09:00:55.004Z",
     "rows": [
       {
         "documentType": "33",
-        "totalDocuments": 111,
+        "totalDocuments": 113,
         "montoExento": 380737,
-        "montoNeto": 265577915,
-        "ivaRecuperable": 50459804,
+        "montoNeto": 266338111,
+        "ivaRecuperable": 50604242,
         "ivaUsoComun": 0,
         "ivaNoRecuperable": 0,
         "montoOtrosImpuestos": 201390,
-        "montoTotal": 316593513
+        "montoTotal": 317498147
       },
       {
         "documentType": "34",
-        "totalDocuments": 21,
-        "montoExento": 19047013,
+        "totalDocuments": 23,
+        "montoExento": 19075543,
         "montoNeto": 0,
         "ivaRecuperable": 0,
         "ivaUsoComun": 0,
         "ivaNoRecuperable": 0,
         "montoOtrosImpuestos": 0,
-        "montoTotal": 19047013
+        "montoTotal": 19075543
       },
       {
         "documentType": "61",
